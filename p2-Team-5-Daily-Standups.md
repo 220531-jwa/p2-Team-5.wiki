@@ -3,6 +3,7 @@ Welcome to the p2-Team-5 wiki!
 # Week 1
 
 **Wednesday 07/06/2022**
+
 *Will*
 * Yesterday: 
 * Today: 
@@ -19,33 +20,35 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks: 
 
 **Thursday 07/07/2022**
-## Will
+
+*Will*
 * Yesterday: 
 * Today: 
 * Roadblocks: 
 
-## TC
+*TC*
 * Yesterday: 
 * Today: 
 * Roadblocks: 
 
-## Joshua
+*Joshua*
 * Yesterday: 
 * Today: 
 * Roadblocks: 
 
 **Friday 07/08/2022**
-## Will
+
+*Will*
 * Yesterday: 
 * Today: 
 * Roadblocks: 
 
-## TC
+*TC*
 * Yesterday: 
 * Today: 
 * Roadblocks: 
 
-## Joshua
+*Joshua*
 * Yesterday: 
 * Today: 
 * Roadblocks: 
