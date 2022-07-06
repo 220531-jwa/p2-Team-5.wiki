@@ -6,49 +6,58 @@ Welcome to the p2-Team-5 wiki!
 
 *Will*
 * Yesterday: 
+* Roadblocks Experienced:
 * Today: 
-* Roadblocks: 
+* Roadblocks Expected: 
 
 *TC*
 * Yesterday: 
+* Roadblocks Experienced:
 * Today: 
-* Roadblocks: 
+* Roadblocks Expected: 
 
 *Joshua*
 * Yesterday: 
+* Roadblocks Experienced:
 * Today: 
-* Roadblocks: 
+* Roadblocks Expected: 
 
 **Thursday 07/07/2022**
 
 *Will*
 * Yesterday: 
+* Roadblocks Experienced:
 * Today: 
-* Roadblocks: 
+* Roadblocks Expected: 
 
 *TC*
 * Yesterday: 
+* Roadblocks Experienced:
 * Today: 
-* Roadblocks: 
+* Roadblocks Expected: 
 
 *Joshua*
 * Yesterday: 
+* Roadblocks Experienced:
 * Today: 
-* Roadblocks: 
+* Roadblocks Expected: 
 
 **Friday 07/08/2022**
 
 *Will*
 * Yesterday: 
+* Roadblocks Experienced:
 * Today: 
-* Roadblocks: 
+* Roadblocks Expected: 
 
 *TC*
 * Yesterday: 
+* Roadblocks Experienced:
 * Today: 
-* Roadblocks: 
+* Roadblocks Expected: 
 
 *Joshua*
 * Yesterday: 
+* Roadblocks Experienced:
 * Today: 
-* Roadblocks: 
+* Roadblocks Expected: 
