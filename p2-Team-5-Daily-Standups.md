@@ -61,3 +61,105 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Experienced:
 * Today: 
 * Roadblocks Expected: 
+
+# Week 2
+
+**Monday 07/11/2022**
+
+*Will*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+*TC*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+*Joshua*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+**Tuesday 07/12/2022**
+
+*Will*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+*TC*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+*Joshua*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+**Wednesday 07/13/2022**
+
+*Will*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+*TC*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+*Joshua*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+**Thursday 07/14/2022**
+
+*Will*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+*TC*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+*Joshua*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+**Friday 07/15/2022**
+
+*Will*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+*TC*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+*Joshua*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
