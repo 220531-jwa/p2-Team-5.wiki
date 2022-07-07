@@ -2,7 +2,7 @@ Welcome to the p2-Team-5 wiki!
 
 # Week 1
 
-**Wednesday 07/06/2022**
+<u>**Wednesday 07/06/2022**</u>
 
 *Will*
 * Yesterday: 
