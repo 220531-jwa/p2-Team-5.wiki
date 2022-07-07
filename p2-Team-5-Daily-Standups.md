@@ -11,10 +11,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *TC*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: N/A
+* Roadblocks Experienced: N/A
+* Today: Get started
+* Roadblocks Expected: None
 
 *Joshua*
 * Yesterday: 
@@ -31,10 +31,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *TC*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Made the kanban table, readme file, and brainstormed ideas
+* Roadblocks Experienced: None in particular
+* Today: Prototyping database and model structure
+* Roadblocks Expected: None
 
 *Joshua*
 * Yesterday: 
