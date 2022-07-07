@@ -17,10 +17,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: None
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Instantiated kanban(which was later populated by TC) and wiki, and then worked on test cases for the SeleniumExercise assignment
+* Roadblocks Experienced: N/A
+* Today: Discussing database/model structure, writing Selenium tests for SeleniumExercise assignment
+* Roadblocks Expected: N/A
 
 <u>**Friday 07/08/2022**</u>
 
