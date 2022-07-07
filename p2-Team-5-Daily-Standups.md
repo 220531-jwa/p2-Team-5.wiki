@@ -22,7 +22,7 @@ Welcome to the p2-Team-5 wiki!
 * Today: 
 * Roadblocks Expected: 
 
-**Thursday 07/07/2022**
+<u>**Thursday 07/07/2022**</u>
 
 *Will*
 * Yesterday: 
@@ -42,7 +42,7 @@ Welcome to the p2-Team-5 wiki!
 * Today: 
 * Roadblocks Expected: 
 
-**Friday 07/08/2022**
+<u>**Friday 07/08/2022**</u>
 
 *Will*
 * Yesterday: 
@@ -62,7 +62,7 @@ Welcome to the p2-Team-5 wiki!
 * Today: 
 * Roadblocks Expected: 
 
-**Saturday 07/09/2022**
+<u>**Saturday 07/09/2022**</u>
 
 *Will*
 * Yesterday: 
@@ -82,7 +82,7 @@ Welcome to the p2-Team-5 wiki!
 * Today: 
 * Roadblocks Expected: 
 
-**Sunday 07/10/2022**
+<u>**Sunday 07/10/2022**</u>
 
 *Will*
 * Yesterday: 
@@ -104,7 +104,7 @@ Welcome to the p2-Team-5 wiki!
 
 # Week 2
 
-**Monday 07/11/2022**
+<u>**Monday 07/11/2022**</u>
 
 *Will*
 * Yesterday: 
@@ -124,7 +124,7 @@ Welcome to the p2-Team-5 wiki!
 * Today: 
 * Roadblocks Expected: 
 
-**Tuesday 07/12/2022**
+<u>**Tuesday 07/12/2022**</u>
 
 *Will*
 * Yesterday: 
@@ -144,7 +144,7 @@ Welcome to the p2-Team-5 wiki!
 * Today: 
 * Roadblocks Expected: 
 
-**Wednesday 07/13/2022**
+<u>**Wednesday 07/13/2022**</u>
 
 *Will*
 * Yesterday: 
@@ -164,7 +164,7 @@ Welcome to the p2-Team-5 wiki!
 * Today: 
 * Roadblocks Expected: 
 
-**Thursday 07/14/2022**
+<u>**Thursday 07/14/2022**</u>
 
 *Will*
 * Yesterday: 
@@ -184,7 +184,7 @@ Welcome to the p2-Team-5 wiki!
 * Today: 
 * Roadblocks Expected: 
 
-**Friday 07/15/2022**
+<u>**Friday 07/15/2022**</u>
 
 *Will*
 * Yesterday: 
@@ -204,7 +204,7 @@ Welcome to the p2-Team-5 wiki!
 * Today: 
 * Roadblocks Expected: 
 
-**Saturday 07/16/2022**
+<u>**Saturday 07/16/2022**</u>
 
 *Will*
 * Yesterday: 
@@ -224,7 +224,7 @@ Welcome to the p2-Team-5 wiki!
 * Today: 
 * Roadblocks Expected: 
 
-**Sunday 07/17/2022**
+<u>**Sunday 07/17/2022**</u>
 
 *Will*
 * Yesterday: 
