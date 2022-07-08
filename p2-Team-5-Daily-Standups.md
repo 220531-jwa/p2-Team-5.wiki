@@ -25,22 +25,22 @@ Welcome to the p2-Team-5 wiki!
 <u>**Friday 07/08/2022**</u>
 
 *Will*
-* Yesterday: 
-* Roadblocks 
-* Today:
-* Roadblocks Expected: 
+* Yesterday: Discussed database/model structure, writing Selenium tests for SeleniumExercise assignment
+* Roadblocks Experienced: Sleep deprivation
+* Today: Presenting SeleniumExercise assignment, work on project 2
+* Roadblocks Expected: N/A
 
 *TC*
+* Yesterday: Worked on the ItemType, PetType, Pronouns, and UserComments models
+* Roadblocks Experienced: Some emojis used as pet image stand-ins don't display in Eclipse or DBeaver, necessitating Firefox testing to make sure they were being stored correctly.
+* Today: Assist in getting some feature files and unit tests written.
+* Roadblocks Expected: N/A
+
+*Joshua*
 * Yesterday: 
 * Roadblocks Experienced:
 * Today: 
 * Roadblocks Expected: 
-
-*Joshua*
-* Yesterday: Discussed database/model structure, writing Selenium tests for SeleniumExercise assignment
-* Roadblocks Experienced: Experienced: Sleep deprivation
-* Today: Presenting SeleniumExercise assignment, work on project 2
-* Roadblocks Expected: N/A
 
 <u>**Saturday 07/09/2022**</u>
 
