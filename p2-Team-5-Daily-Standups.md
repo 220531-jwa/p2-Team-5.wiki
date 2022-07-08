@@ -25,7 +25,7 @@ Welcome to the p2-Team-5 wiki!
 <u>**Friday 07/08/2022**</u>
 
 *Will*
-* Yesterday: Discussed database/model structure, writing Selenium tests for SeleniumExercise assignment
+* Yesterday: Discussed database/model structure, writing Selenium tests for SeleniumExercise assignment. Created minimal implementations of DAO, Service, and Controller layers for test writing purposes.
 * Roadblocks Experienced: Sleep deprivation
 * Today: Presenting SeleniumExercise assignment, work on project 2
 * Roadblocks Expected: N/A
