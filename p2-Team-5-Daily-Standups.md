@@ -25,10 +25,10 @@ Welcome to the p2-Team-5 wiki!
 <u>**Friday 07/08/2022**</u>
 
 *Will*
-* Yesterday: Discussed database/model structure, writing Selenium tests for SeleniumExercise assignment
-* Roadblocks Experienced: Sleep deprivation
-* Today: Presenting SeleniumExercise assignment, work on project 2
-* Roadblocks Expected: N/A
+* Yesterday: 
+* Roadblocks 
+* Today:
+* Roadblocks Expected: 
 
 *TC*
 * Yesterday: 
@@ -37,10 +37,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Discussed database/model structure, writing Selenium tests for SeleniumExercise assignment
+* Roadblocks Experienced: Experienced: Sleep deprivation
+* Today: Presenting SeleniumExercise assignment, work on project 2
+* Roadblocks Expected: N/A
 
 <u>**Saturday 07/09/2022**</u>
 
