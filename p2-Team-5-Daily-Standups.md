@@ -45,14 +45,14 @@ Welcome to the p2-Team-5 wiki!
 <u>**Saturday 07/09/2022**</u>
 
 *Will*
-* Yesterday: 
-* Roadblocks Experienced:
+* Yesterday: N/A
+* Roadblocks Experienced: N/A
 * Today: N/A
 * Roadblocks Expected: N/A
 
 *TC*
-* Yesterday: 
-* Roadblocks Experienced:
+* Yesterday: N/A
+* Roadblocks Experienced: N/A
 * Today: N/A
 * Roadblocks Expected: N/A
 
@@ -79,7 +79,7 @@ Welcome to the p2-Team-5 wiki!
 *Joshua*
 * Yesterday: Implemented the step classes and pages for login
 * Roadblocks Experienced: Merge conflicts galore, what a treat
-* Today: Implementing the step classes and pages for inventory, updating relevant html and js, and more to be added once I do it. Fixing faulty Service tests written by another team member for both Pet and User service tests
+* Today: Implementing the step classes and pages for inventory, updating relevant html and js files, and more to be added once I do it. Fixing faulty Service tests written by another team member for both Pet and User service tests
 * Roadblocks Expected: who knows: expect nothing, react to everything
 
 # Week 2
