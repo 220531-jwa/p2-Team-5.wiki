@@ -37,10 +37,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: N/A
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Discussed database/model structure, wrote Selenium tests for SeleniumExercise assignment
+* Roadblocks Experienced: Sleep deprivation
+* Today: Populate all feature files, as well as corresponding steps, runners, and pages associated with them. I personally implemented the login and inventory features
+* Roadblocks Expected: N/A
 
 <u>**Saturday 07/09/2022**</u>
 
@@ -57,10 +57,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Populated all feature files, as well as corresponding steps, runners, and pages associated with them. I personally implemented the login and inventory feature files, as well as partially completed the corresponding pages and runners
+* Roadblocks Experienced: N/A
+* Today: Implementing the step classes and pages for the login and inventory features
+* Roadblocks Expected: N/A
 
 <u>**Sunday 07/10/2022**</u>
 
