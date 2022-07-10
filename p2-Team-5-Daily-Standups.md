@@ -47,14 +47,14 @@ Welcome to the p2-Team-5 wiki!
 *Will*
 * Yesterday: 
 * Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Today: N/A
+* Roadblocks Expected: N/A
 
 *TC*
 * Yesterday: 
 * Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Today: N/A
+* Roadblocks Expected: N/A
 
 *Joshua*
 * Yesterday: Populated all feature files, as well as corresponding steps, runners, and pages associated with them. I personally implemented the login and inventory feature files, as well as partially completed the corresponding pages and runners
@@ -65,14 +65,14 @@ Welcome to the p2-Team-5 wiki!
 <u>**Sunday 07/10/2022**</u>
 
 *Will*
-* Yesterday: 
-* Roadblocks Experienced:
+* Yesterday: N/A
+* Roadblocks Experienced: N/A
 * Today: 
 * Roadblocks Expected: 
 
 *TC*
-* Yesterday: 
-* Roadblocks Experienced:
+* Yesterday: N/A
+* Roadblocks Experienced: N/A
 * Today: 
 * Roadblocks Expected: 
 
@@ -213,10 +213,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *TC*
-* Yesterday: 
+* Yesterday:
 * Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Today: N/A
+* Roadblocks Expected:
 
 *Joshua*
 * Yesterday: 
