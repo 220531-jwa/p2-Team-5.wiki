@@ -79,7 +79,7 @@ Welcome to the p2-Team-5 wiki!
 *Joshua*
 * Yesterday: Implemented the step classes and pages for login
 * Roadblocks Experienced: Merge conflicts galore, what a treat
-* Today: Implementing the step classes and pages for inventory, updating relevant html and js, and more to be added once I do it
+* Today: Implementing the step classes and pages for inventory, updating relevant html and js, and more to be added once I do it. Fixing faulty Service tests written by another team member
 * Roadblocks Expected: who knows: expect nothing, react to everything
 
 # Week 2
