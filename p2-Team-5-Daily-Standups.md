@@ -93,10 +93,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *TC*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Wrote Pet page's feature file and unit tests
+* Roadblocks Experienced: Unfamiliarity with Cucumber
+* Today: Finish unit tests and get basic DAOs working
+* Roadblocks Expected: None at the moment. 
 
 *Joshua*
 * Yesterday: 
