@@ -113,10 +113,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *TC*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Finished pet profile page's unit tests
+* Roadblocks Experienced: Team still had unit tests to write on other pages, couldn't start DAO stuff until they were done
+* Today: Write DAO and hopefully Service layer for the Pet object
+* Roadblocks Expected: Simple lack of time
 
 *Joshua*
 * Yesterday: 
