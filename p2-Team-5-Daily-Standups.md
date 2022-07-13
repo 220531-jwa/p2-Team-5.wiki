@@ -79,7 +79,7 @@ Welcome to the p2-Team-5 wiki!
 *Joshua*
 * Yesterday: Implemented the step classes and pages for login
 * Roadblocks Experienced: Merge conflicts galore, what a treat
-* Today: Implementing the step classes and pages for inventory, updating relevant html and js files, and more to be added once I do it. Fixing faulty Service tests written by another team member for both Pet and User service tests
+* Today: Implementing the step classes and pages for inventory, updating relevant html and js files, and more to be added once I do it. Fixing faulty Service tests for both Pet and User service tests
 * Roadblocks Expected: who knows: expect nothing, react to everything
 
 # Week 2
@@ -99,10 +99,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: None at the moment. 
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Implemented the step classes and pages for inventory, updated relevant html and js files. Fixed faulty Service tests
+* Roadblocks Experienced: overslept, still able to do the quiz though
+* Today: work on tests
+* Roadblocks Expected: insomnia
 
 <u>**Tuesday 07/12/2022**</u>
 
@@ -119,10 +119,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: Simple lack of time
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: worked on tests
+* Roadblocks Experienced: insomnia/tiredness
+* Today: writing DAO, service, and controller for User
+* Roadblocks Expected: N/A
 
 <u>**Wednesday 07/13/2022**</u>
 
@@ -139,10 +139,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: Sleep deprivation
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: wrote DAO, service, and controller for User
+* Roadblocks Experienced: N/A
+* Today: implement paths within driver, do endpoint testing with Postman, and then work on HTML, CSS/Bootstrap, JS
+* Roadblocks Expected: N/A
 
 <u>**Thursday 07/14/2022**</u>
 
