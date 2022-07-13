@@ -133,10 +133,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *TC*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Completed the basic Pet controller/service/DAO pipeline
+* Roadblocks Experienced: connection.properties neither configured nor located correctly
+* Today: Pet-related JS and HTML
+* Roadblocks Expected: Sleep deprivation
 
 *Joshua*
 * Yesterday: 
