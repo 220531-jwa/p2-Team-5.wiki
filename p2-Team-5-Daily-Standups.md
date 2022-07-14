@@ -141,7 +141,7 @@ Welcome to the p2-Team-5 wiki!
 *Joshua*
 * Yesterday: wrote DAO, service, and controller for User
 * Roadblocks Experienced: N/A
-* Today: implement paths within driver, do endpoint testing with Postman, and then work on HTML, CSS/Bootstrap, JS
+* Today: implement paths within driver, do endpoint testing with Postman, and then work on HTML, CSS/Bootstrap, JS. integrated S3 and EC2
 * Roadblocks Expected: N/A
 
 <u>**Thursday 07/14/2022**</u>
@@ -161,7 +161,7 @@ Welcome to the p2-Team-5 wiki!
 *Joshua*
 * Yesterday: Implemented paths within driver, did endpoint testing with Postman, and then worked on HTML, CSS/Bootstrap, JS. Also updated UserDAO, UserService, and UserController
 * Roadblocks Experienced: buttons weren't linking correctly, the problem was fixed though
-* Today: 
+* Today: integrated S3 and EC2, more to come
 * Roadblocks Expected: N/A
 
 <u>**Friday 07/15/2022**</u>
