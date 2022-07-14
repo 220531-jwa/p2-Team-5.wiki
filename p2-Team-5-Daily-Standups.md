@@ -159,10 +159,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced:
+* Yesterday: Implemented paths within driver, did endpoint testing with Postman, and then worked on HTML, CSS/Bootstrap, JS. Also updated UserDAO, UserService, and UserController
+* Roadblocks Experienced: buttons weren't linking correctly, the problem was fixed though
 * Today: 
-* Roadblocks Expected: 
+* Roadblocks Expected: N/A
 
 <u>**Friday 07/15/2022**</u>
 
