@@ -223,3 +223,23 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Experienced:
 * Today: 
 * Roadblocks Expected: 
+
+<u>**Monday 07/18/2022**</u>
+
+*Will*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: 
+* Roadblocks Expected: 
+
+*TC*
+* Yesterday:
+* Roadblocks Experienced:
+* Today: N/A
+* Roadblocks Expected:
+
+*Joshua*
+* Yesterday: 
+* Roadblocks Experienced:
+* Today: Group 5 Project 2 presentation
+* Roadblocks Expected: 
