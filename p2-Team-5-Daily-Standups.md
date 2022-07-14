@@ -153,10 +153,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *TC*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Completed MVP's for pet functionality
+* Roadblocks Experienced: None
+* Today: Connect pet viewing to user profiles and pet creation to the homepage so they're not orphaned resources. 
+* Roadblocks Expected: Sleep deprivation. 
 
 *Joshua*
 * Yesterday: Implemented paths within driver, did endpoint testing with Postman, and then worked on HTML, CSS/Bootstrap, JS. Also updated UserDAO, UserService, and UserController
