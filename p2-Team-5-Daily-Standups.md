@@ -173,10 +173,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *TC*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: Completed all Pet-object Stretch goals, un-orphaned the petProfile and createPet pages.
+* Roadblocks Experienced: None. 
+* Today: Assist in styling, testing, and bugfixing as needed
+* Roadblocks Expected: None
 
 *Joshua*
 * Yesterday: integrated S3 and EC2, worked on user functionality MVPs
