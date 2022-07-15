@@ -179,10 +179,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: integrated S3 and EC2, worked on user functionality MVPs
+* Roadblocks Experienced: sleep deprivation
+* Today: continuing work on user functionality MVPs
+* Roadblocks Expected: N/A
 
 <u>**Saturday 07/16/2022**</u>
 
