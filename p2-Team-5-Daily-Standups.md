@@ -181,7 +181,7 @@ Welcome to the p2-Team-5 wiki!
 *Joshua*
 * Yesterday: integrated S3 and EC2, worked on user functionality MVPs
 * Roadblocks Experienced: sleep deprivation
-* Today: continuing work on user functionality MVPs
+* Today: continuing work on user functionality MVPs, edit login and inventory steps
 * Roadblocks Expected: N/A
 
 <u>**Saturday 07/16/2022**</u>
@@ -199,10 +199,10 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected: 
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: continued work on user functionality MVPs, edited login and inventory steps
+* Roadblocks Experienced: N/A
+* Today: implement homePage steps, refine ec2-branch, work on powerpoint, work on css styling
+* Roadblocks Expected: N/A
 
 <u>**Sunday 07/17/2022**</u>
 
