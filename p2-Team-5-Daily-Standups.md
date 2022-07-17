@@ -219,27 +219,27 @@ Welcome to the p2-Team-5 wiki!
 * Roadblocks Expected:
 
 *Joshua*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: implemented homePage steps, refined ec2-branch, worked on powerpoint, worked on css styling
+* Roadblocks Experienced: N/A
+* Today: finishing ec2-branch refinement, finishing powerpoint, practicing presentation
+* Roadblocks Expected: N/A
 
 <u>**Monday 07/18/2022**</u>
 
 *Will*
 * Yesterday: 
 * Roadblocks Experienced:
-* Today: 
+* Today: Group 5 Project 2 presentation
 * Roadblocks Expected: 
 
 *TC*
 * Yesterday:
 * Roadblocks Experienced:
-* Today: N/A
+* Today: Group 5 Project 2 presentation
 * Roadblocks Expected:
 
 *Joshua*
 * Yesterday: 
-* Roadblocks Experienced:
+* Roadblocks Experienced: N/A
 * Today: Group 5 Project 2 presentation
 * Roadblocks Expected: 
