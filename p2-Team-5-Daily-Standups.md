@@ -67,14 +67,14 @@ Welcome to the p2-Team-5 wiki!
 *Will*
 * Yesterday: N/A
 * Roadblocks Experienced: N/A
-* Today: 
-* Roadblocks Expected: 
+* Today: N/A
+* Roadblocks Expected: N/A
 
 *TC*
 * Yesterday: N/A
 * Roadblocks Experienced: N/A
-* Today: 
-* Roadblocks Expected: 
+* Today: N/A
+* Roadblocks Expected: N/A
 
 *Joshua*
 * Yesterday: Implemented the step classes and pages for login
@@ -187,16 +187,16 @@ Welcome to the p2-Team-5 wiki!
 <u>**Saturday 07/16/2022**</u>
 
 *Will*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: N/A
+* Roadblocks Experienced: N/A
+* Today: N/A
+* Roadblocks Expected: N/A
 
 *TC*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: N/A
+* Roadblocks Experienced: N/A
+* Today: N/A
+* Roadblocks Expected: N/A
 
 *Joshua*
 * Yesterday: continued work on user functionality MVPs, edited login and inventory steps
@@ -207,39 +207,39 @@ Welcome to the p2-Team-5 wiki!
 <u>**Sunday 07/17/2022**</u>
 
 *Will*
-* Yesterday: 
-* Roadblocks Experienced:
-* Today: 
-* Roadblocks Expected: 
+* Yesterday: N/A
+* Roadblocks Experienced: N/A
+* Today: N/A
+* Roadblocks Expected: N/A
 
 *TC*
-* Yesterday:
-* Roadblocks Experienced:
+* Yesterday: N/A
+* Roadblocks Experienced: N/A
 * Today: N/A
-* Roadblocks Expected:
+* Roadblocks Expected: N/A
 
 *Joshua*
 * Yesterday: implemented homePage steps, refined ec2-branch, worked on powerpoint, worked on css styling
 * Roadblocks Experienced: N/A
-* Today: finishing ec2-branch refinement, finishing powerpoint, practicing presentation
+* Today: finishing powerpoint, adding Javadoc to code, practicing presentation
 * Roadblocks Expected: N/A
 
 <u>**Monday 07/18/2022**</u>
 
 *Will*
-* Yesterday: 
-* Roadblocks Experienced:
+* Yesterday: N/A
+* Roadblocks Experienced: N/A
 * Today: Group 5 Project 2 presentation
 * Roadblocks Expected: 
 
 *TC*
-* Yesterday:
-* Roadblocks Experienced:
+* Yesterday: N/A
+* Roadblocks Experienced: N/A
 * Today: Group 5 Project 2 presentation
 * Roadblocks Expected:
 
 *Joshua*
-* Yesterday: 
+* Yesterday: finished powerpoint, added Javadoc to code, practiced presentation
 * Roadblocks Experienced: N/A
 * Today: Group 5 Project 2 presentation
-* Roadblocks Expected: 
+* Roadblocks Expected: N/A
